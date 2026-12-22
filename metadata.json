@@ -1,0 +1,6 @@
+{
+  "name": "ستارز العلوم",
+  "description": "لعبة كرة قدم تعليمية جماعية بنظام فيزياء Soccer Stars مربوطة ببنك أسئلة Supabase وتقسيمة الدروس مع وضع مشاهدة المعلم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

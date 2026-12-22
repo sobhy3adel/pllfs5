@@ -1,0 +1,316 @@
+import type { GradeId, RawQuestionBank } from '../shared/types.ts';
+
+/**
+ * Built-in fallback sample banks following the exact Supabase `sobhy3adel/be`
+ * Unit -> Concept -> Lesson -> Question[] JSONB schema.
+ * Used automatically until SUPABASE_URL & SUPABASE_KEY are configured in Secrets
+ * or a teacher imports their own JSON bank file.
+ */
+export const SAMPLE_BANKS: Partial<Record<GradeId, RawQuestionBank>> = {
+  g4: {
+    'Unit 1: Living Systems & Adaptation': {
+      'Concept 1.1: Adaptation & Survival': {
+        'Lesson 1: Structural & Behavioral Adaptation': [
+          {
+            id: 'g4_u1c1l1_1',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which adaptation helps the polar bear stay warm in icy habitats?',
+            options: ['Long ears', 'Thick white fur and fat layer', 'Sandy-colored skin', 'Broad flat leaves'],
+            answer: 'Thick white fur and fat layer',
+          },
+          {
+            id: 'g4_u1c1l1_2',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'The fennec fox pants like a dog in order to:',
+            options: ['Store extra water', 'Cool its body temperature', 'Camouflage in snow', 'Swim faster'],
+            answer: 'Cool its body temperature',
+          },
+          {
+            id: 'g4_u1c1l1_3',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Blending in with the surrounding environment to hide from predators is called:',
+            options: ['Migration', 'Hibernation', 'Camouflage', 'Respiration'],
+            answer: 'Camouflage',
+          },
+          {
+            id: 'g4_u1c1l1_4',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'Why does the acacia tree produce poison in its leaves when animals start eating them?',
+            options: ['To attract insects', 'To stop animals from eating it', 'To store sunlight', 'To grow taller faster'],
+            answer: 'To stop animals from eating it',
+          },
+          {
+            id: 'g4_u1c1l1_5',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which animal has extra-large ears to lose excess body heat?',
+            options: ['Arctic fox', 'Polar bear', 'Fennec fox', 'Penguin'],
+            answer: 'Fennec fox',
+          },
+          {
+            id: 'g4_u1c1l1_6',
+            type: 'choose',
+            difficulty: 'Hard',
+            question: 'Penguin feet stay warm on ice without freezing because of:',
+            options: ['Thick feathers on toes', 'Warm and cold blood vessels weaving closely', 'Living underground', 'Running non-stop'],
+            answer: 'Warm and cold blood vessels weaving closely',
+          },
+          {
+            id: 'g4_u1c1l1_7',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'A bird flying south for the winter is an example of:',
+            options: ['Structural adaptation', 'Behavioral adaptation', 'Physical change', 'Digestion'],
+            answer: 'Behavioral adaptation',
+          },
+          {
+            id: 'g4_u1c1l1_8',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'The bull shark is unique because it can live in:',
+            options: ['Only cold oceans', 'Both salt water and fresh water', 'Desert sand', 'Deep caves'],
+            answer: 'Both salt water and fresh water',
+          },
+          {
+            id: 'g4_u1c1l1_9',
+            type: 'true/false',
+            difficulty: 'Easy',
+            question: 'The polar bear has thick white fur to camouflage in the snow and stay warm.',
+            answer: 'True',
+          },
+          {
+            id: 'g4_u1c1l1_10',
+            type: 'true/false',
+            difficulty: 'Easy',
+            question: 'Fennec foxes have very small ears to trap heat inside their bodies.',
+            answer: 'False',
+          },
+        ],
+        'Lesson 2: Digestive & Respiratory Systems': [
+          {
+            id: 'g4_u1c1l2_1',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which organ mixes food with digestive acid and juices into a soupy liquid?',
+            options: ['Esophagus', 'Stomach', 'Trachea', 'Lungs'],
+            answer: 'Stomach',
+          },
+          {
+            id: 'g4_u1c1l2_2',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'During inhalation, the diaphragm muscle:',
+            options: ['Moves upward', 'Contracts and moves downward', 'Stops moving', 'Pushes air out'],
+            answer: 'Contracts and moves downward',
+          },
+          {
+            id: 'g4_u1c1l2_3',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'Fish breathe dissolved oxygen in water using their:',
+            options: ['Lungs', 'Gills', 'Fins', 'Scales'],
+            answer: 'Gills',
+          },
+          {
+            id: 'g4_u1c1l2_4',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'Where does most nutrient absorption into the blood happen?',
+            options: ['Mouth', 'Esophagus', 'Small intestine', 'Stomach'],
+            answer: 'Small intestine',
+          },
+          {
+            id: 'g4_u1c1l2_5',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which gas do humans exhale in a larger amount than they inhale?',
+            options: ['Oxygen', 'Nitrogen', 'Carbon dioxide', 'Helium'],
+            answer: 'Carbon dioxide',
+          },
+          {
+            id: 'g4_u1c1l2_6',
+            type: 'choose',
+            difficulty: 'Hard',
+            question: 'Which organ absorbs water from undigested food before it leaves the body?',
+            options: ['Large intestine', 'Lungs', 'Trachea', 'Esophagus'],
+            answer: 'Large intestine',
+          },
+        ],
+      },
+      'Concept 1.2: Senses at Work': {
+        'Lesson 1: Nervous System & Reflexes': [
+          {
+            id: 'g4_u1c2l1_1',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which organ is the main control center of the nervous system?',
+            options: ['Heart', 'Stomach', 'Brain', 'Spinal cord'],
+            answer: 'Brain',
+          },
+          {
+            id: 'g4_u1c2l1_2',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'Dolphins locate fish underwater using:',
+            options: ['Shadow tracking', 'Echolocation', 'Smell', 'Night vision'],
+            answer: 'Echolocation',
+          },
+          {
+            id: 'g4_u1c2l1_3',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which nocturnal animal can turn its head almost completely around to listen for prey?',
+            options: ['Owl', 'Camel', 'Frog', 'Shark'],
+            answer: 'Owl',
+          },
+          {
+            id: 'g4_u1c2l1_4',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'Pulling your hand back quickly from a hot cup is called a:',
+            options: ['Camouflage', 'Reflex action', 'Hibernation', 'Digestion'],
+            answer: 'Reflex action',
+          },
+        ],
+      },
+    },
+    'Unit 2: Motion & Energy': {
+      'Concept 2.1: Starting and Stopping': {
+        'Lesson 1: Balanced & Unbalanced Forces': [
+          {
+            id: 'g4_u2c1l1_1',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'The force that pulls objects downward toward the Earth is:',
+            options: ['Friction', 'Gravity', 'Magnetism', 'Push'],
+            answer: 'Gravity',
+          },
+          {
+            id: 'g4_u2c1l1_2',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'What slows down a rolling football across the grass?',
+            options: ['Gravity only', 'Friction', 'Sunlight', 'Mass'],
+            answer: 'Friction',
+          },
+          {
+            id: 'g4_u2c1l1_3',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'When two teams pull a rope with equal opposite forces, the forces are:',
+            options: ['Unbalanced', 'Balanced', 'Accelerating', 'Circular'],
+            answer: 'Balanced',
+          },
+          {
+            id: 'g4_u2c1l1_4',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'Which force causes a moving soccer ball to change speed when kicked harder?',
+            options: ['Balanced force', 'Unbalanced force', 'Zero force', 'Static energy'],
+            answer: 'Unbalanced force',
+          },
+          {
+            id: 'g4_u2c1l1_5',
+            type: 'choose',
+            difficulty: 'Hard',
+            question: 'When a ball sits at the top of a ramp before rolling down, it has the highest:',
+            options: ['Kinetic energy', 'Potential energy', 'Sound energy', 'Thermal energy'],
+            answer: 'Potential energy',
+          },
+        ],
+      },
+    },
+  },
+  g5: {
+    'Unit 1: Plant Needs & Ecosystems': {
+      'Concept 1.1: Plant Needs': {
+        'Lesson 1: Photosynthesis Process': [
+          {
+            id: 'g5_u1c1l1_1',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which gas do green plants absorb from the air during photosynthesis?',
+            options: ['Oxygen', 'Carbon dioxide', 'Nitrogen', 'Hydrogen'],
+            answer: 'Carbon dioxide',
+          },
+          {
+            id: 'g5_u1c1l1_2',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which vessels carry water and minerals upward from the roots to the leaves?',
+            options: ['Phloem', 'Xylem', 'Stomata', 'Petals'],
+            answer: 'Xylem',
+          },
+          {
+            id: 'g5_u1c1l1_3',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'Tiny openings on plant leaves that let gases enter and leave are called:',
+            options: ['Roots', 'Stomata', 'Chlorophyll', 'Seeds'],
+            answer: 'Stomata',
+          },
+          {
+            id: 'g5_u1c1l1_4',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'What sugar does a plant produce as food during photosynthesis?',
+            options: ['Salt', 'Glucose', 'Starch only', 'Protein'],
+            answer: 'Glucose',
+          },
+          {
+            id: 'g5_u1c1l1_5',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which vessels transport food downward from the leaves to all plant parts?',
+            options: ['Xylem', 'Phloem', 'Stem bark', 'Root hairs'],
+            answer: 'Phloem',
+          },
+        ],
+      },
+    },
+  },
+  g6: {
+    'Unit 1: Systems & Cells': {
+      'Concept 1.1: The Cell as a System': {
+        'Lesson 1: Plant vs Animal Cell': [
+          {
+            id: 'g6_u1c1l1_1',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which organelle is known as the powerhouse of the cell?',
+            options: ['Nucleus', 'Mitochondria', 'Vacuole', 'Cell wall'],
+            answer: 'Mitochondria',
+          },
+          {
+            id: 'g6_u1c1l1_2',
+            type: 'choose',
+            difficulty: 'Easy',
+            question: 'Which structure is found in plant cells but NOT in animal cells?',
+            options: ['Cell membrane', 'Nucleus', 'Cell wall', 'Cytoplasm'],
+            answer: 'Cell wall',
+          },
+          {
+            id: 'g6_u1c1l1_3',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'Which organelle controls cell activities and stores genetic material?',
+            options: ['Golgi apparatus', 'Nucleus', 'Ribosome', 'Chloroplast'],
+            answer: 'Nucleus',
+          },
+          {
+            id: 'g6_u1c1l1_4',
+            type: 'choose',
+            difficulty: 'Medium',
+            question: 'Chloroplasts contain a green pigment called:',
+            options: ['Hemoglobin', 'Chlorophyll', 'Insulin', 'Cellulose'],
+            answer: 'Chlorophyll',
+          },
+        ],
+      },
+    },
+  },
+};
